@@ -1,0 +1,1 @@
+Footer bar example
